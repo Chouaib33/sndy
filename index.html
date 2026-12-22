@@ -396,8 +396,7 @@ ul.docs li svg{color:var(--brand)}
 .paper{background:#fff;color:#1c2420;border:1px solid #d8dfda;border-radius:8px;
   padding:36px 42px 26px;box-shadow:var(--shadow);font-size:15.5px;line-height:2.05}
 .paper .p-head{text-align:center}
-.paper .p-kingdom{font-family:"Noto Kufi Arabic",sans-serif;font-size:21px;font-weight:800;color:#07392c;line-height:1.6}
-.paper .p-head small{color:#8a6d2a;font-weight:700;font-size:12.5px;letter-spacing:.4px}
+.paper .p-title{font-family:"Noto Kufi Arabic",sans-serif;font-size:30px;font-weight:800;color:#07392c;line-height:1.5;letter-spacing:.5px}
 .paper .p-rule{height:5px;border-radius:99px;margin:14px 0 22px;
   background:linear-gradient(90deg,#07392c 0 72%,#b98a2f 72% 100%)}
 .paper .p-sender{line-height:1.95}
@@ -415,10 +414,8 @@ ul.docs li svg{color:var(--brand)}
 .paper .p-sign{display:flex;justify-content:space-between;gap:24px;margin-top:30px;flex-wrap:wrap}
 .paper .p-sign .sig{text-align:center;min-width:170px}
 .paper .p-sign .sig .line{border-bottom:1px dotted #9dbbab;height:52px;margin-bottom:6px}
-.paper .p-foot{margin-top:36px;border-top:1px solid #e4eae6;padding-top:9px;
-  font-size:11px;color:#93a29a;text-align:center;line-height:1.7}
 @media (max-width:640px){.paper{padding:24px 18px 18px;font-size:14.5px}
-  .paper .p-kingdom{font-size:18px}.paper .p-dest{font-size:15.5px}}
+  .paper .p-title{font-size:25px}.paper .p-dest{font-size:15.5px}}
 .form2{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
 @media (max-width:640px){.form2{grid-template-columns:1fr}}
 .form2 .field{margin:8px 0}
@@ -1136,7 +1133,78 @@ var DB = [
  sum:"يقر القانون الإطار 97.13 حقوق الأشخاص في وضعية إعاقة في الصحة والتعليم والشغل والولوجيات والمشاركة، وتعمل الدولة والجماعات على إدماجهم ومناهضة التمييز ضدهم.",
  steps:["اطلب شهادة الإعاقة من الجهات الصحية المختصة.","استفسر لدى التعاون الوطني عن برامج الدعم والإدماج.","عند التمييز في الشغل أو الولوج، وثّق وقدّم شكاية للجهات المختصة."],
  docs:["شهادة طبية بالإعاقة","بطاقة التعريف"],
- warn:"التمييز بسبب الإعاقة ممنوع قانوناً."}
+ warn:"التمييز بسبب الإعاقة ممنوع قانوناً."},
+{id:"w-harass",code:"مدونة الشغل (القانون 65.99)",art:"الأخطاء الجسيمة والتحرش في العمل",topic:"work",
+ title:"التحرش في العمل وحقوق الأجير",
+ kw:["تحرش","تحرش جنسي خدمة","harcelement","المدير كيتحرش","تحرش في الخدمة"],
+ sum:"التحرش الجنسي والعنف والسب الفادح داخل العمل أخطاء جسيمة تبرر إنهاء العقد من الطرف المتضرر مع التعويض، ويمنع القانون كل تمييز أو انتقام من الأجير الذي يشتكي.",
+ steps:["وثّق الوقائع: التواريخ، الرسائل، والشهود، بلا ما تحذف حتى دليل.","اشتكِ كتابة لإدارة المقاولة واحتفظ بنسخة مختومة أو برسالة مضمونة.","توجه لمفتشية الشغل، وعند التحرش الجنسي أو التهديد قدّم شكاية للنيابة العامة أيضاً."],
+ docs:["رسائل وصور شاشة مؤرخة","شهادات الشهود","نسخة الشكاية الكتابية"],
+ warn:"ما تستقيلش تحت الضغط قبل ما توثق؛ الاستقالة قد تضيّع تعويضاتك."},
+{id:"a-casier",code:"قانون المسطرة الجنائية (القانون 22.01)",art:"السجل العدلي ورد الاعتبار",topic:"admin",
+ title:"السجل العدلي: استخراج البطاقة رقم 3",
+ kw:["سجل عدلي","casier judiciaire","بطاقة رقم 3","حسن السيرة","fiche anthropometrique"],
+ sum:"البطاقة رقم 3 من السجل العدلي تلخّص الأحكام النهائية المسجلة، وتطلب عادة للشغل أو المسابقات. تطلب من المحكمة الابتدائية لمحل الازدياد أو عبر البوابة الإلكترونية لوزارة العدل.",
+ steps:["حدد الغرض: شغل، مسابقة، أو ملف إداري.","اطلب البطاقة من المحكمة الابتدائية لمحل ازديادك أو من بوابة وزارة العدل الإلكترونية.","إلا ظهر حكم قديم وساليتي العقوبة، استفسر عن مسطرة رد الاعتبار لمحوه من البطاقة."],
+ docs:["بطاقة التعريف الوطنية","عقد الازدياد عند الطلب"],
+ warn:"رد الاعتبار عندو آجال وشروط حسب نوع العقوبة؛ ما تخلّصش أي وسيط يوعدك بمحو السجل خارج المسطرة."},
+{id:"a-aide",code:"المساعدة القضائية",art:"المجانية القضائية للمحتاجين",topic:"admin",
+ title:"المساعدة القضائية: محامٍ ومصاريف مجاناً",
+ kw:["مساعدة قضائية","محامي مجاني","ما عنديش فلوس المحامي","aide juridictionnelle","مجانية القضاء"],
+ sum:"من لا تسمح له موارده بتحمل مصاريف التقاضي يمكنه طلب المساعدة القضائية: تعيين محامٍ والإعفاء من الرسوم القضائية كلياً أو جزئياً، بعد بحث في وضعيته المادية.",
+ steps:["قدّم طلب المساعدة القضائية لرئيس المحكمة الابتدائية أو مكتب المساعدة القضائية بها.","أرفق ما يثبت ضعف الموارد: شهادة عدم الشغل أو كشف الدخل وشهادة السكنى.","تابع القرار؛ عند القبول يعيَّن لك محامٍ وتعفى من الرسوم حسب القرار."],
+ docs:["بطاقة التعريف","شهادة السكنى","ما يثبت الدخل أو عدم الشغل"],
+ warn:"طلب المساعدة ما كيوقفش آجال الطعن دائماً؛ قدّمو بكري وراقب الأجل القانوني لقضيتك."},
+{id:"c-mandat",code:"قانون الالتزامات والعقود",art:"الوكالة",topic:"civil",
+ title:"الوكالة: توكيل شخص وعزل الوكيل",
+ kw:["وكالة","توكيل","procuration","وكيل","عزل الوكيل","وكالة خاصة"],
+ sum:"الوكالة عقد يفوّض به شخص غيره للقيام بتصرف قانوني باسمه. الوكالة الخاصة تحدد التصرف بدقة، والعامة أوسع، ويمكن للموكّل عزل الوكيل وإشعار الجهات المعنية بالعزل.",
+ steps:["حدد في الوكالة التصرفات المسموحة بدقة، وفضّل الوكالة الخاصة على العامة.","حرّر الوكالة لدى العدول أو الموثق أو صدّق على الإمضاء حسب الجهة المطلوبة.","عند العزل، أخبر الوكيل والجهات التي يتعامل معها كتابة واحتفظ بالإثبات."],
+ docs:["بطاقتا تعريف الموكّل والوكيل","الوثائق موضوع التصرف"],
+ warn:"وكالة عامة بلا حدود خطيرة؛ ما توكّلش على البيع أو القبض إلا لشخص تثق فيه وبنص محدد."},
+{id:"m-dette",code:"قانون الالتزامات والعقود",art:"إثبات الدين واسترجاعه",topic:"money",
+ title:"إثبات الدين واسترجاع مبلغ أقرضته",
+ kw:["سلفت واحد","دين بلا وثيقة","اعتراف بالدين","رجع ليا فلوسي","تسليف","reconnaissance de dette"],
+ sum:"من أقرض مبلغاً يحتاج إثباتاً: اعتراف بالدين مصدّق الإمضاء، تحويل بنكي، شيك أو كمبيالة، أو رسائل واضحة. بلا إثبات يصعب الحكم، فالكتابة قبل التسليم هي الحماية.",
+ steps:["قبل ما تسلّف: حرّر اعترافاً بالدين بالمبلغ والأجل وصدّق على الإمضاء.","إلا سلّفتي بلا وثيقة: اجمع التحويلات والرسائل وطالب كتابة برسالة مضمونة.","عند الامتناع: إنذار ثم دعوى أمام المحكمة الابتدائية بالمبلغ والتعويض."],
+ docs:["اعتراف بالدين أو تحويل بنكي","رسائل المطالبة","بطاقة تعريف المدين إن توفرت"],
+ warn:"الديون تتقادم بمرور الزمن؛ طالب كتابة قبل ما يفوت الأجل واحتفظ بالإثبات."},
+{id:"m-lettre",code:"مدونة التجارة (القانون 15.95)",art:"الكمبيالة والسند لأمر",topic:"money",
+ title:"الكمبيالة والسند لأمر: الأداء والاحتجاج",
+ kw:["كمبيالة","سند لامر","lettre de change","billet a ordre","كمبيالة رجعات"],
+ sum:"الكمبيالة والسند لأمر وسيلتا أداء وائتمان لهما قوة تنفيذية عند احترام الشكليات والآجال، منها الاحتجاج بعدم الأداء داخل الأجل القانوني لحفظ الحقوق ضد الموقّعين.",
+ steps:["تحقق من بيانات الكمبيالة: المبلغ، الأجل، التوقيع، واسم المستفيد.","عند عدم الأداء في الأجل: حرّر الاحتجاج لدى الجهة المختصة داخل الأجل القانوني.","طالب قضائياً بالمبلغ والفوائد والمصاريف، أو اسلك مسطرة الأمر بالأداء عند توفر شروطها."],
+ docs:["أصل الكمبيالة أو السند","محضر الاحتجاج","ما يثبت العلاقة التجارية"],
+ warn:"تفويت أجل الاحتجاج قد يضيّع حقوقك ضد بعض الموقّعين؛ تحرك فور رجوع الكمبيالة."},
+{id:"r-indivision",code:"مدونة الحقوق العينية (القانون 39.08)",art:"الملكية المشاعة والشفعة والقسمة",topic:"realestate",
+ title:"العقار المشاع: القسمة والشفعة",
+ kw:["عقار مشاع","قسمة","شفعة","ملك على الشياع","indivision","شركاء في الدار"],
+ sum:"في العقار على الشياع لكل شريك حق طلب القسمة إن لم تكن ممنوعة باتفاق أو قانون، وللشريك حق الشفعة عند بيع حصة شريكه لغيره داخل الأجل القانوني وبشروطه.",
+ steps:["اطلب شهادة الملكية لمعرفة الشركاء والحصص والرهون.","جرّب القسمة الرضائية موثقة؛ عند التعذر ارفع دعوى قسمة قضائية.","عند بيع حصة لغير الشركاء: مارس الشفعة داخل الأجل القانوني من تاريخ العلم الرسمي."],
+ docs:["شهادة الملكية","عقود التملك أو الإراثة","تصميم العقار إن توفر"],
+ warn:"أجل الشفعة قصير ويبدأ من التبليغ الرسمي؛ التأخر يسقط الحق."},
+{id:"f-mixte",code:"مدونة الأسرة (القانون 70.03)",art:"زواج المغاربة بالأجانب",topic:"family",
+ title:"الزواج المختلط: مغربي(ة) مع أجنبي(ة)",
+ kw:["زواج مختلط","زواج اجنبي","نتزوج اجنبية","mariage mixte","زواج مغربية باجنبي"],
+ sum:"زواج المغربي أو المغربية بأجنبي يخضع لمدونة الأسرة ومسطرة خاصة لدى قاضي الأسرة المكلف بالزواج، مع وثائق تثبت الهوية والأهلية والحالة العائلية للطرف الأجنبي وترجمتها عند الحاجة.",
+ steps:["هيّئ وثائق الطرفين: الهوية، عقد الازدياد، شهادة العزوبة أو الطلاق، وشهادة الكفاءة للزواج للطرف الأجنبي.","ترجم الوثائق الأجنبية ترجمة رسمية وصدّقها حسب الحالة.","قدّم الملف لقاضي الأسرة المكلف بالزواج وانتظر الإذن قبل العقد لدى العدول."],
+ docs:["جواز سفر الطرف الأجنبي","شهادة الكفاءة للزواج","ترجمات رسمية للوثائق الأجنبية"],
+ warn:"الزواج العرفي أو في الخارج بلا تذييل بالصيغة التنفيذية قد لا ينتج آثاره في المغرب."},
+{id:"a-perte",code:"الوثائق الإدارية والتصريح بالضياع",art:"ضياع الوثائق الرسمية",topic:"admin",
+ title:"ضياع الوثائق: التصريح وطلب بدل",
+ kw:["ضاعت ليا لاكارط","ضياع وثائق","تصريح بالضياع","سرقو ليا الاوراق","declaration de perte"],
+ sum:"عند ضياع أو سرقة بطاقة التعريف أو جواز السفر أو رخصة السياقة، صرّح فوراً لدى الشرطة أو الدرك، ثم اطلب بدلاً من الجهة المختصة بوصل التصريح.",
+ steps:["صرّح بالضياع أو السرقة لدى أقرب مصلحة شرطة أو درك وخد وصل التصريح.","اطلب بدل الوثيقة من الجهة المصدرة: الأمن الوطني للبطاقة، السلطة المحلية لجواز السفر، مصلحة رخص السياقة للرخصة.","راقب حساباتك وغيّر كلمات السر إلا ضاع الهاتف أو وثائق بنكية معها."],
+ docs:["وصل التصريح بالضياع","صور شمسية","عقد الازدياد عند الطلب"],
+ warn:"التصريح الفوري يحميك إلا تستعملات وثائقك في نصب أو تزوير."},
+{id:"f-parents",code:"مدونة الأسرة (القانون 70.03)",art:"نفقة الأقارب والوالدين",topic:"family",
+ title:"نفقة الوالدين والأقارب",
+ kw:["نفقة الوالدين","نصرف على الوالدة","نفقة الاب","نفقة الام","pension parents"],
+ sum:"تجب نفقة الوالدين على الأولاد الموسرين عند عجز الوالدين عن الكسب، وتقدَّر حسب حاجة المنفَق عليه وقدرة المنفِق، ويمكن طلبها قضائياً عند الامتناع.",
+ steps:["اتفقوا عائلياً كتابة على مبلغ وطريقة الأداء إن أمكن.","عند الامتناع: قدّم طلب النفقة لقسم قضاء الأسرة مع إثبات الحاجة ودخل الأولاد.","اطلب التنفيذ أو الاقتطاع عند صدور الحكم والامتناع عن الأداء."],
+ docs:["عقود الازدياد لإثبات القرابة","ما يثبت دخل الأولاد","ما يثبت حاجة الوالدين ومصاريف العلاج"],
+ warn:"النفقة تشمل الغذاء والكسوة والعلاج والسكن حسب القدرة والحاجة."}
+
 ];
 
 /* مرادفات الدارجة والفرنسية -> المصطلح القانوني */
@@ -1245,7 +1313,7 @@ var FOLLOWUPS = {
 var TOPIC_AR = {work:"الشغل",family:"الأسرة",money:"المال والشيك",home:"الكراء والسكن",civil:"العقود والمستهلك",realestate:"العقار والتعمير",traffic:"السير",penal:"الجنائي",admin:"الإداري",tax:"الضريبة",company:"الشركات",health:"الصحة والتغطية"};
 /* إعدادات وحالة الجلسة (داخل الجلسة فقط، بلا تخزين دائم) */
 var SETTINGS = {threshold:2.5, showSources:true};
-var STATS = {asked:0, answered:0, refused:0, up:0, down:0};
+var STATS = {asked:0, answered:0, refused:0, up:0, down:0, ai:0, local:0, clarify:0, topics:{}};
 var UNANSWERED = [], AUDIT = [];
 function logAudit(action, detail){
   AUDIT.unshift({time:new Date(), action:action, detail:detail||""});
@@ -1255,7 +1323,7 @@ function logAudit(action, detail){
    قانونية تُستعمل في البحث المحلي؛ الجواب نفسه من قاعدة النصوص الرسمية.
    المفتاح لا يوضع أبداً في الكود أو المتصفح: GEMINI_API_KEY سرّ في الخادم فقط.
    إلا غاب المفتاح أو فشل الخادم، يرجع كل شيء للمحرك المدمج بلا خطأ ظاهر. */
-var AI_CONFIG = {provider:"gemini-server", model:"gemini-2.5-flash-lite",
+var AI_CONFIG = {provider:"gemini-server", model:"gemini-3.5-flash", /* Gemini Flash فقط، بلا Lite */
   endpoint:"https://sndy-gemini.chouatbtai.workers.dev", connected:true,
   serverOk:null, keyConfigured:null};
 var healthCache = {at:0, data:null};
@@ -1351,15 +1419,15 @@ function geminiUnderstand(q, ctxQuestion){
   var question = q;
   if(ctxQuestion && q.length < 70)
     question = "سياق المحادثة — السؤال السابق: " + ctxQuestion + "\nالسؤال الحالي: " + q;
-  return postJSON("/understand", {question:question}, 12000).then(function(d){
+  return postJSON("/understand", {question:question, model:AI_CONFIG.model}, 12000).then(function(d){
     if(!d) return null;
     var terms = d.terms || d.keywords || [];
     if(typeof terms === "string") terms = terms.split(/[،,;؛\n]+|\s{2,}/);
     terms = terms.map(function(t){ return typeof t === "string" ? t.trim() : (t && t.term) || ""; })
       .filter(function(t){ return t; }).slice(0,8);
-    if(!terms.length && d.legal === false) return {terms:[], topic:null, legal:false};
+    if(!terms.length && d.legal === false) return {terms:[], topic:null, legal:false, model:d.model || null};
     if(!terms.length) return null;
-    return {terms:terms, topic:domainToTopic(d.topic || d.domain), legal:d.legal !== false};
+    return {terms:terms, topic:domainToTopic(d.topic || d.domain), legal:d.legal !== false, model:d.model || null};
   });
 }
 /* شرح Gemini من النصوص اللي لقاها البحث المحلي: كيصيفط السؤال والمواد
@@ -1411,7 +1479,7 @@ function answerLabels(lang){ return ANSWER_LABELS[lang] || ANSWER_LABELS.en; }
 function geminiAnswer(q, articles, language){
   if(AI_CONFIG.provider !== "gemini-server" || !articles || !articles.length)
     return Promise.resolve(null);
-  return postJSON("/answer", {question:q, language:language || detectLanguage(q),
+  return postJSON("/answer", {question:q, model:AI_CONFIG.model, language:language || detectLanguage(q),
     articles:articles.map(function(a){
       return {law:a.law, article:a.article, text:a.text};
     })}, 25000).then(function(d){
@@ -1420,6 +1488,43 @@ function geminiAnswer(q, articles, language){
     if(!a || typeof a !== "object") return null;
     return (a.summary || a.explanation || a.steps) ? a : null;
   });
+}
+/* أسئلة غامضة أو خارج القانون («فين هاني؟»): الـAI هو اللي يجاوب الأول
+   عبر POST /chat في الخادم — يرد بلغة السائل، يطلب التوضيح ويرجعو
+   للمواضيع القانونية، بلا ما يخترع مواد أو آجال. إلا ما كانش /chat
+   منشوراً بعد أو فشل، كنعرضو طلب توضيح ودود ماشي رفض قاعدة بيانات. */
+function geminiChat(q, language, ctxQuestion){
+  if(AI_CONFIG.provider !== "gemini-server") return Promise.resolve(null);
+  return postJSON("/chat", {question:q, model:AI_CONFIG.model,
+    language:language || detectLanguage(q), context:ctxQuestion || ""}, 20000)
+  .then(function(d){
+    if(!d) return null;
+    var a = d.answer || d.result || d;
+    if(!a || typeof a !== "object") return null;
+    var summary = String(a.summary || a.reply || a.text || "").trim();
+    var explanation = String(a.explanation || "").trim();
+    return (summary || explanation) ? {summary:summary, explanation:explanation} : null;
+  });
+}
+function clarificationAnswer(q){
+  var lang = detectLanguage(q);
+  var T = {
+    darija:{lead:"سمعتك، ولكن ما فهمتش بالضبط شنو بغيتي. أنا سندي، مساعد قانوني مغربي، وكنعاونك في المشاكل القانونية: الشغل، الأسرة، الكراء، الشيك، الضرب والتهديد، والإدارة.",
+      body:"قول ليا شنو وقع ليك بالضبط: شنو المشكل، مع من، وإمتى وقع؟ وغادي نجاوبك بالمادة القانونية والخطوات اللي تدير."},
+    ar:{lead:"سمعتك، لكن لم أفهم بالضبط ما تريد. أنا سندي، مساعد قانوني مغربي، وأساعدك في المشاكل القانونية: الشغل، الأسرة، الكراء، الشيك، الاعتداء والتهديد، والإدارة.",
+      body:"قل لي ما حدث لك بالضبط: ما المشكل، مع من، ومتى حدث؟ وسأجيبك بالمادة القانونية والخطوات العملية."},
+    fr:{lead:"Je vous ai lu, mais je n'ai pas bien compris votre demande. Je suis Sndi, assistant juridique marocain : travail, famille, location, chèque, agression, administration.",
+      body:"Dites-moi exactement ce qui s'est passé : quel est le problème, avec qui, et quand ? Je vous répondrai avec l'article de loi et les démarches à suivre."},
+    en:{lead:"I read your message, but I did not quite understand what you need. I am Sndi, a Moroccan legal assistant: work, family, rent, cheques, assault, administration.",
+      body:"Tell me exactly what happened: what is the problem, with whom, and when? I will answer with the legal article and the steps to take."}
+  };
+  var t = T[lang] || T.en;
+  var chips = '<div class="followups">' +
+    ["ضربني واحد، شنو ندير؟","طردني المشغل بلا تعويض","مول الدار بغى يخرجني من الكراء","رجع ليا شيك بدون مؤونة"]
+    .map(function(x){return '<button class="fu" data-q="' + esc(x) + '">' + esc(x) + '</button>';}).join("") + '</div>';
+  return {refused:false, topic:null, conf:null, language:lang, noTools:true,
+    plain:t.lead + " " + t.body, simple:null,
+    body:'<p class="lead">' + esc(t.lead) + '</p><p>' + esc(t.body) + '</p>' + chips};
 }
 function aiList(v){
   if(Array.isArray(v)) return v.map(function(x){return String(x||"").trim();}).filter(Boolean);
@@ -1805,13 +1910,17 @@ function buildAnswer(q, ctxTopic, gemini){
     if(rel.length && (!top || top.score < SETTINGS.threshold)) u.results = rel.concat(u.results), top = u.results[0];
   }
   if(!top || top.score < SETTINGS.threshold || (top.score < 5 && !top.exact)){
-    var nearest = u.results.slice(0,4);
+    var nearest = u.results.filter(function(x){return x.score >= 2.5;}).slice(0,4);
     var chips = nearest.length
       ? '<p><b>أقرب مواضيع عندي لسؤالك — اضغط على واحد:</b></p><div class="followups">' +
         nearest.map(function(x){return '<button class="fu" data-q="' + esc(x.rec.title) + '">' + esc(x.rec.title) + '</button>';}).join("") + '</div>'
       : '<p><b>جرّب واحداً من هاد المجالات:</b></p><div class="followups">' +
         ["طردني المشغل بلا تعويض","بغيت نطلق بالشقاق","رجع ليا شيك بدون مؤونة","مول الدار بغى يخرجني","نصب عليا واحد، شنو ندير؟","بغيت نأسس شركة"].map(function(x){return '<button class="fu" data-q="' + esc(x) + '">' + esc(x) + '</button>';}).join("") + '</div>';
-    var rescue = u.results.filter(function(x){return x.score >= 1.5;}).slice(0,5);
+    var rescue = u.results.filter(function(x){return x.score >= 1;}).slice(0,5);
+    if(!rescue.length) rescue = u.results.slice(0,4);
+    if(!rescue.length && ctxTopic)
+      rescue = DB.filter(function(r){return r.topic === ctxTopic;}).slice(0,4)
+        .map(function(r){return {rec:r, score:0, hits:[]};});
     return {refused:true, gemini:!!gemini, maps:u.maps, topic:ctxTopic, language:detectLanguage(q),
       articles:rescue.map(function(x){return {law:x.rec.code, article:x.rec.art, title:x.rec.title,
         text:x.rec.sum + (x.rec.steps ? "\nخطوات عملية: " + x.rec.steps.join("؛ ") : "") +
@@ -1819,10 +1928,10 @@ function buildAnswer(q, ctxTopic, gemini){
           (x.rec.warn ? "\nتنبيه: " + x.rec.warn : "")};}),
       sourceArticles:rescue.map(function(x){return {law:x.rec.code, article:x.rec.art, title:x.rec.title};}),
       nearest:nearest.map(function(x){return x.rec.title;}),
-      lead:"بصراحة، ما لقيتش في قاعدة بياناتي نصاً قانونياً يجاوب على سؤالك بدقة، وما غاديش نخترع ليك جواب.",
-      body:"<p>سجّلت سؤالك في لائحة الأسئلة غير المجابة باش نطوّرو القاعدة. جرّب تعاود الصياغة بكلمات أبسط أو حدّد المجال.</p>" + chips +
+      lead:"ما وصلتش لجواب دقيق على سؤالك من النصوص الرسمية اللي عندي دابا، وما غاديش نخترع ليك مادة أو أجل.",
+      body:"<p>عاود قول ليا شنو وقع بالضبط: شنو المشكل، مع من، وإمتى؟ أو اضغط على أقرب موضوع لتحت.</p>" + chips +
            "<p>إلا كانت قضيتك مستعجلة أو فيها أجل قانوني، توجّه مباشرة لمحامٍ أو لمصلحة الاستشارة القانونية بالمحكمة الابتدائية.</p>",
-      plain:"ما لقيتش جواباً موثوقاً في قاعدة البيانات على هاد السؤال."};
+      plain:"ما وصلتش لجواب دقيق على هاد السؤال. عاود شرح ليا شنو وقع بالضبط."};
   }
   var rec = top.rec;
   var related = u.results.slice(1).filter(function(x){return x.score >= Math.max(3, top.score*0.45);}).slice(0,2);
@@ -1910,8 +2019,8 @@ function answerNode(m, instant){
     '<button class="act" data-a="copy">' + ICONS.copy + ' نسخ الجواب</button>' +
     '<a class="act" style="text-decoration:none" target="_blank" rel="noopener" href="https://wa.me/?text=' + encodeURIComponent(m.plain) + '">' + ICONS.wa + ' مشاركة واتساب</a>' +
     (m.simple ? '<button class="act" data-a="simple">' + ICONS.simple + ' بسّطها بالدارجة</button>' : '') +
-    (!m.refused ? '<button class="act" data-a="complaint">' + ICONS.doc + ' صاوب شكاية جاهزة</button>' : '') +
-    (!m.refused ? '<button class="act" data-a="remind">' + ICONS.clock + ' ذكّرني بالأجل</button>' : '') +
+    (!m.refused && !m.noTools ? '<button class="act" data-a="complaint">' + ICONS.doc + ' صاوب شكاية جاهزة</button>' : '') +
+    (!m.refused && !m.noTools ? '<button class="act" data-a="remind">' + ICONS.clock + ' ذكّرني بالأجل</button>' : '') +
     '<button class="act" data-a="up" aria-label="جواب مفيد">' + ICONS.up + '</button>' +
     '<button class="act" data-a="down" aria-label="جواب غير مفيد">' + ICONS.down + '</button>';
   acts.addEventListener("click", function(e){
@@ -1999,7 +2108,7 @@ function ask(q, presetSimple){
   var think = document.createElement("div"); think.className = "msg";
   think.innerHTML = '<div class="ans-head"><div class="mark">' + MARK + '</div><b>سندي كيقلّب…</b></div>' +
     '<div class="think-card"><div class="progress"><i></i></div><div class="think">' +
-    '<div class="step"><span class="spin"></span> كنفهم قصدك بالذكاء الاصطناعي ونحوّل كلامك لمصطلحات قانونية</div>' +
+    '<div class="step"><span class="spin"></span> الذكاء الاصطناعي كيقرا سؤالك ويفهم قصدك الأول</div>' +
     '<div class="step"><span class="spin"></span> كنقلّب في قاعدة النصوص القانونية الرسمية</div>' +
     '<div class="step"><span class="spin"></span> كنصيغ الجواب بلغة سؤالك: المادة، الخطوات والمصدر</div></div>' +
     '<div class="skel" aria-hidden="true"></div><div class="skel s2" aria-hidden="true"></div><div class="skel s3" aria-hidden="true"></div></div>';
@@ -2013,7 +2122,7 @@ function ask(q, presetSimple){
   setGenerating(true);
 
   var steps = think.querySelectorAll(".step");
-  var answer = null, finished = false, minElapsed = false;
+  var answer = null, finished = false, minElapsed = false, aiPending = false;
   if(presetSimple){
     answer = {refused:false, topic:current.topic, conf:null, plain:presetSimple, simple:null,
        body:'<p class="lead">' + esc(presetSimple) + '</p>'};
@@ -2024,24 +2133,42 @@ function ask(q, presetSimple){
     var prepare = function(g){
       if(finished) return;
       answer = buildAnswer(q, current.topic, g);
-      if(!answer.articles || !answer.articles.length){
-        if(minElapsed) finish();
+      aiPending = true;
+      var done = function(){ aiPending = false; if(!finished && minElapsed) finish(); };
+      /* الـAI يفكر الأول دائماً: سؤال غامض أو خارج القانون، أو ما لقينا
+         حتى نص قريب — Gemini يجاوب عبر /chat ويطلب التوضيح، بدل رفض
+         جاف من قاعدة البيانات. */
+      if(answer.refused && (!g || g.legal === false ||
+          !answer.articles || !answer.articles.length)){
+        geminiChat(q, answer.language, prevUser).then(function(ai){
+          if(finished) return;
+          if(ai){
+            var pars = ai.explanation.split(/\n{2,}|\n/).map(function(x){return x.trim();}).filter(Boolean);
+            answer = {refused:false, topic:current.topic, conf:null, language:answer.language,
+              aiAnswer:true, simple:null, noTools:true,
+              plain:[ai.summary, ai.explanation].filter(Boolean).join(" "),
+              body:(ai.summary ? '<p class="lead">' + esc(ai.summary) + '</p>' : '') +
+                pars.map(function(x){return "<p>" + esc(x) + "</p>";}).join("")};
+          } else {
+            answer = clarificationAnswer(q);
+          }
+          done();
+        }).catch(function(){ if(!finished){ answer = clarificationAnswer(q); done(); } });
         return;
       }
+      if(!answer.articles || !answer.articles.length){ done(); return; }
       /* حتى إلا كان البحث المحلي ضعيفاً، Gemini يصيغ من أقرب النصوص
-         وينبّه إلا ما كفاتش — بدل جواب محلي خاطئ أو رفض جاف. */
-      geminiAnswer(q, answer.articles, answer.language).then(function(ai){
-        if(finished) return null;
-        if(ai && applyAiAnswer(answer, ai, q)){ answer.refused = false; return true; }
-        if(!ai) return geminiAnswer(q, answer.articles, answer.language).then(function(ai2){
-          if(!finished && ai2 && applyAiAnswer(answer, ai2, q)) answer.refused = false;
+         وينبّه إلا ما كفاتش — بدل جواب محلي خاطئ أو رفض جاف.
+         إلا فشل النداء أو ترفض الجواب لرقم مخترع، كنعاودو مرة وحدة. */
+      var attemptAnswer = function(triesLeft){
+        return geminiAnswer(q, answer.articles, answer.language).then(function(ai){
+          if(finished) return null;
+          if(ai && applyAiAnswer(answer, ai, q)){ answer.refused = false; return true; }
+          if(triesLeft > 0) return attemptAnswer(triesLeft - 1);
+          return null;
         });
-        return null;
-      }).then(function(){
-        if(!finished && minElapsed) finish();
-      }).catch(function(){
-        if(!finished && minElapsed) finish();
-      });
+      };
+      attemptAnswer(1).then(done).catch(done);
     };
     geminiUnderstand(q, prevUser).then(prepare).catch(function(){ prepare(null); });
   }
@@ -2056,7 +2183,7 @@ function ask(q, presetSimple){
   });
   timers.push(setTimeout(function(){
     minElapsed = true;
-    if(answer) finish();
+    if(answer && !aiPending) finish();
   }, 1350));
 
   function finish(){
@@ -2066,10 +2193,13 @@ function ask(q, presetSimple){
     timers.forEach(clearTimeout); timers = [];
     var m = {role:"bot", refused:answer.refused, lead:answer.lead, body:answer.body,
              plain:answer.plain, simple:answer.simple, conf:answer.conf, topic:answer.topic,
-             ai:!!answer.aiAnswer, q:q,
+             ai:!!answer.aiAnswer, noTools:!!answer.noTools, q:q,
              src:(answer.sourceArticles || []).map(function(a){return a.law + " — " + a.article;}).join("؛ ")};
     current.msgs.push(m);
     STATS.asked++;
+    if(answer.topic) STATS.topics[answer.topic] = (STATS.topics[answer.topic] || 0) + 1;
+    if(answer.aiAnswer) STATS.ai++; else if(!answer.refused && !answer.noTools) STATS.local++;
+    if(answer.noTools && !answer.aiAnswer) STATS.clarify++;
     if(answer.refused){ STATS.refused++; UNANSWERED.unshift({q:q, time:new Date(), nearest:answer.nearest||[]}); logAudit("سؤال غير مجاب", q); }
     else { STATS.answered++; logAudit(answer.aiAnswer ? "شرح Gemini من النصوص القانونية" : answer.gemini ? "جواب بفهم Gemini + بحث محلي" : "جواب من المحرك المدمج", q); }
     if(answer.topic) current.topic = answer.topic;
@@ -2192,6 +2322,30 @@ function downloadJSON(name, obj){
 }
 function topicCounts(){
   var c = {}; DB.forEach(function(r){ c[r.topic] = (c[r.topic]||0)+1; }); return c;
+}
+/* إحصائيات الاستعمال: بسيطة ومنظمة، من جلسة هاد المتصفح دابا؛
+   الأرقام الدائمة من كل الأجهزة كتجي مع قاعدة البيانات الخادمية. */
+function usageStatsCard(){
+  var pct = function(n, d){ return d ? Math.round(n / d * 100) : 0; };
+  var topTopics = Object.keys(STATS.topics).sort(function(a,b){
+    return STATS.topics[b] - STATS.topics[a]; }).slice(0,5);
+  var maxT = topTopics.length ? STATS.topics[topTopics[0]] : 1;
+  return '<div class="card"><h3><span class="hic">' + ICONS.steps + '</span> إحصائيات الاستعمال</h3>' +
+    '<div class="kpis">' +
+    '<div class="kpi"><b>' + STATS.asked + '</b><span>سؤالاً</span></div>' +
+    '<div class="kpi"><b>' + pct(STATS.answered, STATS.asked) + '%</b><span>نسبة الأجوبة (' + STATS.answered + ' مجاباً)</span></div>' +
+    '<div class="kpi"><b>' + STATS.ai + '</b><span>جواباً بصياغة Gemini Flash</span></div>' +
+    '<div class="kpi"><b>' + STATS.local + '</b><span>جواباً من المحرك المدمج</span></div>' +
+    '<div class="kpi"><b>' + STATS.refused + '</b><span>سؤالاً بلا جواب دقيق</span></div>' +
+    '<div class="kpi"><b>' + pct(STATS.up, STATS.up + STATS.down) + '%</b><span>رضا المستعملين (' + STATS.up + ' إيجابي · ' + STATS.down + ' سلبي)</span></div>' +
+    '</div>' +
+    (topTopics.length
+      ? '<p style="margin:14px 0 6px"><b>أكثر المجالات سؤالاً</b></p>' + topTopics.map(function(t){
+          return '<div class="bar-row"><span>' + esc(TOPIC_AR[t] || t) + '</span><span class="track"><i style="width:' +
+            Math.round(STATS.topics[t] / maxT * 100) + '%"></i></span><b>' + STATS.topics[t] + '</b></div>';
+        }).join("")
+      : '<p class="muted">ما كاين حتى سؤال في هاد الجلسة بعد؛ الأرقام غادي تعمر ملي يسوّل المستعملون.</p>') +
+    '<p class="muted">هاد الأرقام من جلسة هاد المتصفح. الإحصائيات الدائمة من جميع الأجهزة كتتفعّل مع قاعدة البيانات الخادمية وحسابات الإدارة الحقيقية.</p></div>';
 }
 var ADMIN_TABS = [["overview","نظرة عامة"],["users","المستخدمون"],["texts","النصوص القانونية"],["unanswered","أسئلة غير مجابة"],["audit","سجل التدقيق"],["ai","إعدادات AI"],["settings","الإعدادات"]];
 
@@ -2663,6 +2817,7 @@ function renderAdmin(tab){
       Object.keys(counts).sort(function(a,b){return counts[b]-counts[a];}).map(function(t){
         return '<div class="bar-row"><span>' + esc(TOPIC_AR[t]||t) + '</span><span class="track"><i style="width:' + Math.round(counts[t]/max*100) + '%"></i></span><b>' + counts[t] + '</b></div>';
       }).join("") + '</div>' +
+      usageStatsCard() +
       '<div class="grid2"><div class="card"><h3><span class="hic">' + ICONS.check + '</span> جودة الأجوبة</h3>' +
       '<p>تقييمات إيجابية: <b>' + STATS.up + '</b> · سلبية: <b>' + STATS.down + '</b></p>' +
       '<p class="muted">الأسئلة غير المجابة تُسجَّل تلقائياً لتوجيه توسيع القاعدة، بدل اختراع أجوبة.</p></div>' +
@@ -2834,7 +2989,7 @@ function renderAdmin(tab){
       '<p class="muted">قبل كل بحث محلي، سندي كيصيفط السؤال لـ <code class="env">POST /understand</code> باش Gemini يفهم الدارجة ويرجع مصطلحات قانونية تدخل البحث في القاعدة. من بعد ما تلقى المواد، كيصيفط السؤال والمواد لـ <code class="env">POST /answer</code> باش Gemini يشرح من النصوص نفسها: خلاصة، شرح، خطوات، وثائق وتنبيه، والمصدر الرسمي كيبقى ظاهراً. إلا غاب المفتاح أو فشل الخادم، يتعرض الجواب المدمج كما هو بلا أي خطأ ظاهر.</p>' +
       '<p><button class="btn" id="aiHealthBtn">فحص حالة الخادم والمفتاح دابا</button> ' +
       '<a class="btn" target="_blank" rel="noopener" href="' + AI_CONFIG.endpoint + '/health">فتح /health</a></p></div>' +
-      '<div class="card"><h3><span class="hic">' + ICONS.warn + '</span> خطوة وحدة باقية: إدخال المفتاح بوحدك</h3>' +
+      '<div class="card"><h3><span class="hic">' + ICONS.warn + '</span> المفتاح كيبقى سرّ في الخادم</h3>' +
       '<p>المفتاح <b>ما كيتحطش هنا، ولا في الكود، ولا يتصيفط في الشات</b>. كيدخل كسرّ في إعدادات الخادم عند Cloudflare، وهاد الخطوات كتديرها نتا بوحدك مرة وحدة:</p>' +
       '<ol class="steps">' +
       '<li>إلا ما عندكش مفتاح: دخل <a target="_blank" rel="noopener" href="https://aistudio.google.com/">aistudio.google.com</a>، ضغط <b>Get API key</b> ثم <b>Create API key</b>، ونسخ المفتاح وخليه عندك.</li>' +
@@ -2843,24 +2998,19 @@ function renderAdmin(tab){
       '<li>النوع: <b>Secret</b> — الاسم بالضبط: <code class="env">GEMINI_API_KEY</code> — والقيمة: المفتاح اللي نسختي من AI Studio.</li>' +
       '<li>ضغط <b>Save</b> (أو Deploy إلا طلبها)، ثم افتح <a target="_blank" rel="noopener" href="' + AI_CONFIG.endpoint + '/health">رابط /health</a>: خاصك تشوف <code class="env">keyConfigured:true</code>.</li>' +
       '<li>رجع هنا وضغط «فحص حالة الخادم والمفتاح دابا» — غادي تولي الحالة خضراء وGemini يبدا يفهم الأسئلة.</li></ol></div>' +
-      '<div class="card"><h3><span class="hic">' + ICONS.globe + '</span> احتياط مجاني ثانٍ: OpenRouter</h3>' +
-      '<p class="muted">إلا تعطل Gemini أو سالات حصتو المجانية، الخادم يقدر يبدّل تلقائياً لمنصة مجانية ثانية: <b>OpenRouter</b> فيها نماذج مجانية (بـ <code class="env">:free</code> في الاسم) بلا بطاقة بنكية. المفتاح حتى هو سرّ في الخادم فقط، ما كيتحطش في الموقع.</p>' +
-      '<ol class="steps">' +
-      '<li>دخل <a target="_blank" rel="noopener" href="https://openrouter.ai/">openrouter.ai</a>، صاوب حساباً مجانياً، ثم <b>Keys</b> و<b>Create Key</b> ونسخ المفتاح.</li>' +
-      '<li>في Cloudflare: <b>Workers &amp; Pages → sndy-gemini → Settings → Variables and Secrets → Add</b>، النوع <b>Secret</b>، الاسم <code class="env">OPENROUTER_API_KEY</code>، والقيمة هي المفتاح.</li>' +
-      '<li>في كود الخادم، إلا رجع Gemini بخطأ 503 أو 429، عاود نفس الطلب عند <code class="env">https://openrouter.ai/api/v1/chat/completions</code> بنموذج مجاني، بنفس تعليمة: الجواب من النصوص المرسلة فقط وبصيغة JSON.</li>' +
-      '<li>بدائل مجانية أخرى بنفس المبدأ: <b>Groq</b> و<b>Cerebras</b> و<b>Mistral</b> — كلها بمفتاح مجاني كسرّ في الخادم، والموقع ما كيتبدلش.</li></ol>' +
-      '<p class="muted">الموقع جاهز لهاد التبديل: كيعاود المحاولة 3 مرات عند كل فشل، فإلا كان الاحتياط مركّباً في الخادم غادي يجاوب بلا ما يحس المستعمل.</p></div>' +
+      '<div class="card"><h3><span class="hic">' + ICONS.globe + '</span> باش يبقى خدام ديما: Gemini Flash فقط</h3>' +
+      '<p class="muted">النموذج المعتمد هو <b>Gemini Flash</b> بوحدو في الفهم والجواب والمحادثة. الصفحة كتعاود كل طلب 3 مرات عند الفشل العابر (بطء الشبكة أو خطأ 503)، والجواب القانوني كيبقى مربوطاً بالنصوص الرسمية المسترجعة: أي مادة أو رقم ما كاينش فيها كيترفض ويتعاود الطلب.</p>' +
+      '<p class="muted">إلا تعطل Gemini كامل أو سالات الحصة المجانية، المحرك المدمج كيجاوب من قاعدة النصوص بلا ما يتوقف الموقع، والأسئلة الغامضة كترجع بطلب توضيح ودود بدل رفض جاف.</p></div>' +
       '<div class="card"><h3><span class="hic">' + ICONS.scale + '</span> شنو كيدير Gemini في سندي</h3><ul>' +
       '<li><b>يفهم الدارجة</b> ويحوّل سؤال المواطن لمصطلحات قانونية دقيقة (مثال: «طردني المشغل» ← الفصل التعسفي، التعويض عن الضرر).</li>' +
       '<li>المصطلحات تدخل <b>البحث المحلي</b> في قاعدة النصوص الرسمية، وأفضل المواد المسترجعة كتصيفط كاملة لـ <code class="env">POST /answer</code>، وGemini هو اللي يختار وينقّي المعلومة المناسبة منها ويرتبها ويصيغ الجواب النهائي بلغة السائل — القاعدة مصدر الحقيقة، بلا اختراع خارج النصوص.</li>' +
       '<li>إلا تعطّل Gemini أو سالات الحصة المجانية، <b>المحرك المدمج كيجاوب عادي</b> بلا ما يتوقف الموقع.</li></ul></div>' +
       '<div class="card"><h3><span class="hic">' + ICONS.calc + '</span> إعدادات النموذج</h3>' +
-      '<label class="field">النموذج المستهدف في الخادم (Flash-Lite عندو حصة مجانية أكبر بزاف)<select id="aiModel">' +
-      ["gemini-2.5-flash-lite","gemini-2.5-flash","gemini-2.5-pro"].map(function(m){
+      '<label class="field">النموذج المعتمد: Gemini Flash (ماشي Lite)<select id="aiModel">' +
+      ["gemini-3.5-flash"].map(function(m){
         return '<option' + (AI_CONFIG.model===m?" selected":"") + '>' + m + '</option>';
       }).join("") + '</select></label>' +
-      '<p class="muted">النموذج الفعلي كيتحدد في كود الخادم؛ هاد الاختيار للتوثيق والتخطيط.</p>' +
+      '<p class="muted">الصفحة كتصيفط النموذج المطلوب مع كل طلب، والنموذج الفعلي كيتحدد في كود الخادم (<code class="env">MODEL</code> في worker.js). باش يبقى خدام ديما: <b>Gemini Flash فقط</b>، الصفحة كتعاود المحاولة 3 مرات عند كل فشل عابر، وإلا تعطل Gemini كامل أو سالات الحصة المحرك المدمج كيجاوب من النصوص الرسمية — الموقع ما كيوقفش.</p>' +
       '<label class="field">مصدر فهم السؤال<select id="aiProvider">' +
       '<option value="gemini-server"' + (AI_CONFIG.provider==="gemini-server"?" selected":"") + '>Gemini عبر الخادم + fallback للمحرك المدمج</option>' +
       '<option value="builtin"' + (AI_CONFIG.provider==="builtin"?" selected":"") + '>المحرك المدمج فقط (بلا Gemini)</option>' +
@@ -2895,7 +3045,7 @@ function renderAdmin(tab){
           return null;
         }
         return geminiUnderstand("طردني المشغل بلا ما يعطيني تعويض، شنو ندير؟").then(function(g){
-          out.textContent = g ? "Gemini فهم السؤال ورجع: " + g.terms.join("، ")
+          out.textContent = g ? "Gemini فهم السؤال ورجع: " + g.terms.join("، ") + (g.model ? " — النموذج الفعلي: " + g.model : "")
             : "المفتاح مركّب ولكن الاختبار ما رجّعش مصطلحات دابا — المحرك المدمج كيغطي.";
           logAudit("اختبار فهم Gemini", g ? g.terms.join("، ") : "بلا مصطلحات");
         });
@@ -2912,6 +3062,9 @@ function renderAdmin(tab){
       '<div class="card"><h3><span class="hic">' + ICONS.doc + '</span> البيانات والتصدير</h3>' +
       '<p><button class="btn" id="expDb">تصدير قاعدة النصوص JSON</button> ' +
       '<button class="btn" id="resetStats">تصفير إحصائيات الجلسة</button></p></div>' +
+      '<div class="card"><h3><span class="hic">' + ICONS.landmark + '</span> حسابات الإدارة الحقيقية</h3>' +
+      '<p>الحسابات الحقيقية (دخول آمن من أي جهاز، صلاحيات، ومستخدمون من جميع الهواتف) خاصها <b>قاعدة بيانات خادمية</b> — Supabase مختارة ومجانية بلا بطاقة. الخطوات: إنشاء مشروع Supabase بكلمة سر قاعدة البيانات اللي كتختارها نتا في البطاقة الآمنة، تفعيل تسجيل الدخول بالإيميل، ربط الموقع بمفاتيح المشروع العامة، وتقييد لوحة الإدارة بإيميل صاحب الموقع في الخادم.</p>' +
+      '<p class="muted">حتى يتفعّل هاد الربط، اللوحة الحالية محمية محلياً في هاد المتصفح فقط (إيميل صاحب الموقع + كلمة سر مشفرة + قفل تلقائي)، والبيانات المعروضة من هاد الجهاز. ما كنعرضوش هاد الحماية المحلية على أنها حماية خادمية.</p></div>' +
       '<div class="card"><h3><span class="hic">' + ICONS.check + '</span> حماية لوحة الإدارة</h3>' +
       '<p>هاد اللوحة خاصة بصاحب الموقع بوحدو: ملي يدخل بإيميلو وكلمة سر الإدارة في واجهة الدخول، الموقع كيعرفو وكيوريه زر «لوحة الإدارة» في القائمة، أو يقدر يدخل من الرابط الخاص المنتهي بـ <code class="env">#admin</code>. أي إيميل آخر كيترفض، والزوار ما كيشوفو حتى رابط ولا زر إدارة — الزر كيبان غير لصاحب الموقع ملي يدخل بإيميلو.</p>' +
       '<p class="muted">كلمة السر ما كتتخزنش كما هي: كتتخزن مشفرة (hash بـ PBKDF2 وملح عشوائي) في هاد المتصفح. الجلسة كتقفل بوحدها بعد 15 دقيقة بلا نشاط. الحماية الكاملة المؤسساتية غادي تكون بحساب خادم من بعد، ملي يتربط سندي بخادم وقاعدة بيانات.</p>' +
@@ -2952,7 +3105,7 @@ function renderAdmin(tab){
       }).catch(function(){ btn.disabled = false; msg.textContent = "وقع مشكل، عاود المحاولة."; });
     });
     document.getElementById("resetStats").addEventListener("click", function(){
-      STATS = {asked:0, answered:0, refused:0, up:0, down:0}; UNANSWERED = [];
+      STATS = {asked:0, answered:0, refused:0, up:0, down:0, ai:0, local:0, clarify:0, topics:{}}; UNANSWERED = [];
       logAudit("تصفير إحصائيات الجلسة",""); toast("تصفّرات إحصائيات الجلسة");
     });
   }
@@ -3067,7 +3220,7 @@ function buildComplaint(v){
   var subject = {plainte:"شكاية", admin:"طلب", mise:"إنذار وإعذار"}[v.type] +
     (v.subject ? " — " + v.subject : "");
   var lines = [];
-  lines.push("المملكة المغربية");
+  lines.push({plainte:"شكاية", admin:"طلب", mise:"إنذار وإعذار"}[v.type]);
   lines.push("");
   lines.push("الاسم الكامل: " + (v.name || "………………………………"));
   lines.push("رقم البطاقة الوطنية للتعريف: " + (v.cin || "……………………"));
@@ -3076,7 +3229,7 @@ function buildComplaint(v){
   lines.push("");
   lines.push(dest);
   lines.push("");
-  lines.push("الموضوع: " + subject);
+  if(v.subject) lines.push("الموضوع: " + v.subject);
   if(v.against && v.type !== "mise") lines.push("ضد: " + v.against);
   lines.push("");
   lines.push("سلام تام بوجود مولانا الإمام،");
@@ -3128,16 +3281,20 @@ function buildComplaintHTML(v){
     return '<div><span class="lbl">' + lbl + ':</span> ' + esc(val || "……………………") + '</div>';
   };
   return '<div class="paper">' +
-    '<div class="p-head"><div class="p-kingdom">المملكة المغربية</div>' +
-    '<small>شكاية وطلب رسمي</small><div class="p-rule"></div></div>' +
+    '<div class="p-head"><div class="p-title">' +
+      esc({plainte:"شكاية", admin:"طلب", mise:"إنذار وإعذار"}[v.type]) +
+      '</div><div class="p-rule"></div></div>' +
     '<div class="p-sender"><b>' + esc(v.name || "الاسم الكامل") + '</b>' +
       senderLine("رقم البطاقة الوطنية للتعريف", v.cin) +
       senderLine("العنوان", v.address) +
       senderLine("الهاتف", v.phone) + '</div>' +
     '<div class="p-dest">' + esc(c.dest) + '</div>' +
-    '<div class="p-subject">الموضوع: ' + esc(c.subject) +
-      (v.against && v.type !== "mise"
-        ? '<br><span class="against">ضد: ' + esc(v.against) + '</span>' : '') + '</div>' +
+    ((v.subject || (v.against && v.type !== "mise"))
+      ? '<div class="p-subject">' +
+        (v.subject ? 'الموضوع: ' + esc(v.subject) : '') +
+        (v.against && v.type !== "mise"
+          ? (v.subject ? '<br>' : '') + '<span class="against">ضد: ' + esc(v.against) + '</span>' : '') +
+        '</div>' : '') +
     '<div class="p-body">' +
     '<p>سلام تام بوجود مولانا الإمام،</p>' +
     '<p>وبعد، يشرفني أن أتقدم إلى سيادتكم بهذه ' + c.kind +
@@ -3152,7 +3309,6 @@ function buildComplaintHTML(v){
     '</div>' +
     '<div class="p-sign"><div>حرر بـ' + esc(v.city || "…………") + ' في: ' + todayAr() + '</div>' +
     '<div class="sig">الإمضاء<div class="line"></div>' + esc(v.name || "……………………") + '</div></div>' +
-    '<div class="p-foot">صيغة أُعدّت بواسطة سندي — راجع الوقائع والأسماء والتواريخ قبل الإيداع.</div>' +
     '</div>';
 }
 /* تحميل PDF: كنرسمو الورقة كما هي في المتصفح (العربية سليمة) ونحوّلوها
@@ -3184,7 +3340,7 @@ function downloadComplaintPDF(v, btn){
           pdf.addImage(img, "JPEG", 0, -y, pageW, imgH);
           y += pageH; first = false;
         }
-        pdf.save("شكاية-سندي.pdf");
+        pdf.save({plainte:"شكاية.pdf", admin:"طلب.pdf", mise:"إنذار.pdf"}[v.type] || "شكاية.pdf");
         toast("تحمّلات الشكاية PDF");
         logAudit("تحميل شكاية PDF", v.type);
         done();
